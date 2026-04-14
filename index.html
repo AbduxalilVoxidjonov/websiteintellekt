@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intellect — O'quv Markazi</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,700;0,900;1,900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav>
+  <div class="logo">Intellect<span class="logo-dot">Kokand</span></div>
+  <ul>
+     <li><a href="#problem">Nima uchun biz?</a></li>
+    <li><a href="#subject">Fanlar</a></li>
+    <li><a href="#our">Biz haqimizda</a></li>
+    <li><a href="#teacher">O'qituvchilar</a></li>
+    <li><a href="#fikr">Fikrlar</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <button class="nav-cta" onclick="document.getElementById('cta').scrollIntoView({behavior:'smooth'})">
+    Bepul sinov darsi →
+  </button>
+</nav>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-badge">Qo'qon · 2011-yildan beri</div>
+    <h1>Bilim — eng <em>ishonchli</em> investitsiya</h1>
+    <p class="hero-desc">
+      Ingliz tili, Matematika, Fizika, Ona tili, IELTS, SAT va boshqa fanlar bo'yicha
+      tajribali o'qituvchilar bilan kelajagingizni quring.
+    </p>
+    <div class="hero-btns">
+      <button class="btn-primary" onclick="document.getElementById('cta').scrollIntoView({behavior:'smooth'})">
+        Bepul sinov darsi
+      </button>
+      <button class="btn-ghost" onclick="document.getElementById('fanlar').scrollIntoView({behavior:'smooth'})">
+        Fanlarni ko'rish →
+      </button>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-visual">
+      <div class="subject-chip hl-blue">
+        <span class="chip-icon">🇬🇧</span>
+        <span class="chip-name">Ingliz tili</span>
+        <span class="chip-level">Barcha darajalar</span>
+      </div>
+      <div class="subject-chip hl-amber">
+        <span class="chip-icon">📐</span>
+        <span class="chip-name">Matematika</span>
+        <span class="chip-level">1-sinf → Oliy</span>
+      </div>
+      <div class="subject-chip hl-rose">
+        <span class="chip-icon">⚡</span>
+        <span class="chip-name">Fizika</span>
+        <span class="chip-level">7–11-sinf</span>
+      </div>
+      <div class="subject-chip">
+        <span class="chip-icon">📝</span>
+        <span class="chip-name">Ona tili</span>
+        <span class="chip-level">O'zbek tili</span>
+      </div>
+      <div class="subject-chip hl-green">
+        <span class="chip-icon">🌍</span>
+        <span class="chip-name">IELTS / CEFR</span>
+        <span class="chip-level">A1 → C2</span>
+      </div>
+      <div class="subject-chip">
+        <span class="chip-icon">🎓</span>
+        <span class="chip-name">SAT</span>
+        <span class="chip-level">Xalqaro imtihon</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── STATISTIKA ── -->
+<div style="padding: 0 60px; max-width: 1200px; margin: 0 auto;">
+  <div class="stats-strip reveal">
+    <div class="stat-item">
+      <strong>1 5000+</strong>
+      <span>Muvaffaqiyatli o'quvchi</span>
+    </div>
+    <div class="stat-item">
+      <strong>8</strong>
+      <span>Fan yo'nalishi</span>
+    </div>
+    <div class="stat-item">
+      <strong>92%</strong>
+      <span>Maqsadga erishdi</span>
+    </div>
+    <div class="stat-item">
+      <strong>15 yil</strong>
+      <span>Tajriba</span>
+    </div>
+  </div>
+</div>
+
+<!-- ── NIMA UCHUN BIZ ── -->
+<div id="problem" class="problem-wrap" style="margin-top: 80px;">
+  <div class="section reveal">
+    <span class="section-label">Muammo</span>
+    <h2>Ko'pchilik o'quvchilar <em>shu to'siqlar</em>ga duch keladi</h2>
+    <p class="section-sub">Biz aynan shu muammolarni hal qilish uchun ishlaymiz.</p>
+    <div class="problem-grid">
+  <div class="problem-card">
+    <div class="p-icon">📱</div>
+    <h3>Raqamli chalg'ish (Digital Distraction)</h3>
+    <p>Ijtimoiy tarmoqlar va "qisqa videolar" (Reels/TikTok) bolalarda diqqatni jamlash qobiliyatini o'ldirmoqda. O'quvchi 15 daqiqadan ortiq kitobga diqqat qila olmayapti. Bizda diqqatni boshqarish metodikasi ustuvor.</p>
+  </div>
+
+  <div class="problem-card">
+    <div class="p-icon">🧠</div>
+    <h3>Mantiqsiz yodlash (Mechanical Learning)</h3>
+    <p>Ko'pchilik "IELTS" yoki "Matematika"ni shunchaki formulalar yig'indisi deb biladi. Tushunmasdan yodlash imtihonda stress va past natijaga olib keladi. Biz "Nima uchun?" savoliga javob topishni o'rgatamiz.</p>
+  </div>
+
+  <div class="problem-card">
+    <div class="p-icon">🗣️</div>
+    <h3>"Gapira olmaslik" to'sig'i</h3>
+    <p>Ingliz tilini grammatikasini bilishadi, lekin gapirishga kelganda "blok" bor. Bu — o'ziga ishonchsizlik va xato qilishdan qo'rqish natijasi. Bizning muhit bu qo'rquvni sindirish uchun yaratilgan.</p>
+  </div>
+
+  <div class="problem-card">
+    <div class="p-icon">🧭</div>
+    <h3>Motivatsiyaning yo'qligi</h3>
+    <p>O'quvchi nega o'qiyotganini bilmaydi. Maqsad aniq bo'lmaganda, o'qish zerikarli majburiyatga aylanadi. Biz o'quvchilarga xalqaro universitetlar va katta karyera eshiklarini ko'rsatib, ichki motivatsiyani uyg'otamiz.</p>
+  </div>
+</div>
+  </div>
+</div>
+
+<!-- ── FANLAR ── -->
+<div id="subject">
+  <div class="section reveal">
+    <span class="section-label">Kurslar</span>
+    <h2>Biz o'qitadigan <em>fanlar</em></h2>
+    <p class="section-sub">Har bir fan tajribali o'qituvchilar tomonidan kichik guruhlarda o'tiladi.</p>
+    <div class="courses-grid">
+
+      <div class="course-card cc-blue">
+        <span class="course-icon">🇬🇧</span>
+        <h3>Ingliz tili</h3>
+        <p>Grammar, Speaking, Writing va Listening bo'yicha to'liq kurs. Noldan boshlang'ichdan ilg'orgacha barcha darajalar.</p>
+        <div class="course-tags">
+          <span class="tag">Boshlang'ich</span>
+          <span class="tag">O'rta</span>
+          <span class="tag">Ilg'or</span>
+        </div>
+      </div>
+
+      <div class="course-card cc-amber">
+        <span class="course-icon">📐</span>
+        <h3>Matematika</h3>
+        <p>Maktab matematikasidan to olimpiada darajasigacha. Mantiqiy fikrlash va masala yechish ko'nikmalari.</p>
+        <div class="course-tags">
+          <span class="tag">5–11-sinf</span>
+          <span class="tag">Olimpiada</span>
+        </div>
+      </div>
+
+      <div class="course-card cc-rose">
+        <span class="course-icon">⚡</span>
+        <h3>Fizika</h3>
+        <p>Mexanika, elektr, optika va boshqa bo'limlar. Nazariya va amaliy masalalar birgalikda o'tiladi.</p>
+        <div class="course-tags">
+          <span class="tag">7–11-sinf</span>
+          <span class="tag">Olimpiada</span>
+        </div>
+      </div>
+
+      <div class="course-card cc-green">
+        <span class="course-icon">📝</span>
+        <h3>Ona tili</h3>
+        <p>O'zbek tili grammatikasi, diktant, insho yozish va maktab imtihonlariga tayyorgarlik.</p>
+        <div class="course-tags">
+          <span class="tag">5–11-sinf</span>
+          <span class="tag">DTM</span>
+        </div>
+      </div>
+
+      <div class="course-card cc-violet">
+        <span class="course-icon">🌍</span>
+        <h3>IELTS / CEFR</h3>
+        <p>Xalqaro sertifikat olish uchun maxsus tayyorgarlik. A1 dan C2 gacha barcha bandlar bo'yicha intensiv mashg'ulotlar.</p>
+        <div class="course-tags">
+          <span class="tag">Academic</span>
+          <span class="tag">General</span>
+          <span class="tag">B1–C2</span>
+        </div>
+      </div>
+
+      <div class="course-card cc-sky">
+        <span class="course-icon">🎓</span>
+        <h3>SAT</h3>
+        <p>AQSh universitetlariga kirish uchun SAT Math va SAT Evidence-Based Reading & Writing bo'limlari.</p>
+        <div class="course-tags">
+          <span class="tag">Math</span>
+          <span class="tag">EBRW</span>
+          <span class="tag">1400+</span>
+        </div>
+      </div>
+
+      <div class="course-card cc-amber">
+        <span class="course-icon">🔢</span>
+        <h3>Boshlang'ich Matematika</h3>
+        <p>1–4-sinf o'quvchilari uchun matematika asoslari. Qo'shish, ayirish, ko'paytirish, bo'lishdan mantiqiy masalalargacha.</p>
+        <div class="course-tags">
+          <span class="tag">1–4-sinf</span>
+          <span class="tag">O'yin orqali</span>
+        </div>
+      </div>
+
+      <div class="course-card cc-teal">
+        <span class="course-icon">🐣</span>
+        <h3>Kichiklar uchun Ingliz tili</h3>
+        <p>5–10 yosh bolalar uchun ingliz tili. Qo'shiqlar, o'yinlar va rasmlar orqali qiziqarli o'rganish muhiti.</p>
+        <div class="course-tags">
+          <span class="tag">5–10 yosh</span>
+          <span class="tag">O'yin usuli</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- ── TESTIMONIALS ── -->
+<div id="fikr" class="testimonials-wrap">
+  <div class="section reveal">
+    <span class="section-label">Muvaffaqiyat hikoyalari</span>
+    <h2>O'quvchilarimiz <em>nima deydi?</em></h2>
+    <p class="section-sub">INTELLECT oilasining haqiqiy a'zolaridan samimiy e'tiroflar.</p>
+
+    <div class="testimonials-grid testimonials-slider">
+
+      <div class="t-card">
+        <div class="t-quote">"</div>
+        <div class="t-stars">★★★★★</div>
+        <p>IELTS dan 7.5 ball! Avval boshqa joylarda o'qiganimda Reading'dan qiynalardim. Bu yerda "skimming" metodikasini mukammal o'rgatishdi. To'g'ri strategiya bilan natija tezroq kelar ekan.</p>
+        <div class="t-author">
+          <div class="t-avatar">AA</div>
+          <div class="t-author-info">
+            <strong>Asadbek Akramov</strong>
+            <span>IELTS 7.5 · Talaba</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="t-card">
+        <div class="t-quote">"</div>
+        <div class="t-stars">★★★★★</div>
+        <p>Qizim dars tayyorlashga juda erinardi. INTELLECT'dagi o'yin uslubidagi darslardan keyin unda ilmga qiziqish uyg'ondi. Hozir darslarini o'zi mustaqil, quvonch bilan bajaradi.</p>
+        <div class="t-author">
+          <div class="t-avatar av-amber">MG</div>
+          <div class="t-author-info">
+            <strong>Malika G'ofurova</strong>
+            <span>Ota-ona · 2-sinf o'quvchisi</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="t-card">
+        <div class="t-quote">"</div>
+        <div class="t-stars">★★★★★</div>
+        <p>SAT Math bo'yicha tayyorgarlik ko'rib, 740 ball to'pladim. Markazdagi muhit odamni ruhan charchatmaydi, aksincha doimiy motivatsiya berib turishadi. Rahmat!</p>
+        <div class="t-author">
+          <div class="t-avatar av-blue">BN</div>
+          <div class="t-author-info">
+            <strong>Bekzod Nurmatov</strong>
+            <span>SAT 1420 · Grant sohibi</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="t-card">
+        <div class="t-quote">"</div>
+        <div class="t-stars">★★★★★</div>
+        <p>Matematika va mantiq darslari menga dasturlashni tushunishda katta yordam berdi. Murakkab algoritmlarni yechishni o'rganganimdan keyin koding ham osonlashdi.</p>
+        <div class="t-author">
+          <div class="t-avatar av-green">DS</div>
+          <div class="t-author-info">
+            <strong>Diyorbek Sobirov</strong>
+            <span>Junior Developer</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="t-card">
+        <div class="t-quote">"</div>
+        <div class="t-stars">★★★★★</div>
+        <p>Ingliz tilida tushunardim, lekin gapira olmasdim. Speaking klublar va darsdagi doimiy muloqot tufayli "til to'sig'i" (language barrier) yo'qoldi. Hozir erkin so'zlashaman.</p>
+        <div class="t-author">
+          <div class="t-avatar av-purple">LH</div>
+          <div class="t-author-info">
+            <strong>Lola Hakimboyeva</strong>
+            <span>Pre-Inter o'quvchisi</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="t-card">
+        <div class="t-quote">"</div>
+        <div class="t-stars">★★★★★</div>
+        <p>Ona tili va adabiyotdan milliy sertifikat (A daraja) oldim. Testlar ustida ishlash bo'yicha berilgan "lifehack"lar imtihonda vaqtimni ancha tejab berdi.</p>
+        <div class="t-author">
+          <div class="t-avatar av-red">SR</div>
+          <div class="t-author-info">
+            <strong>Sardor Rustamov</strong>
+            <span>A Daraja · Abituriyent</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- ── BIZ HAQIMIZDA ── -->
+<div id="our">
+  <div class="section reveal">
+    <span class="section-label">Biz haqimizda</span>
+    <div class="about-inner">
+      <div class="about-visual">
+        <span class="about-logo-big">Intellect<span>Kokand</span></span>
+        <div class="about-stats-mini">
+          <div class="mini-stat">
+            <strong>1 5000+</strong>
+            <span>O'quvchi bitirdi</span>
+          </div>
+          <div class="mini-stat">
+            <strong>15 yil</strong>
+            <span>Faoliyat davri</span>
+          </div>
+          <div class="mini-stat">
+            <strong>8</strong>
+            <span>Fan yo'nalishi</span>
+          </div>
+          <div class="mini-stat">
+            <strong>25+</strong>
+            <span>Tajribali o'qituvchi</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-text">
+        <h2 style="font-family:'Fraunces',serif;font-size:2.2rem;font-weight:900;letter-spacing:-0.03em;line-height:1.15;">
+          Biz <em style="color:var(--accent2);font-style:normal;">kim</em> ekanmiz?
+        </h2>
+        <p>IntellectKokand — 2011-yilda Qo'qon shahrida tashkil etilgan o'quv markazi. Bizning maqsadimiz: har bir o'quvchi o'z potentsialini to'liq ro'yobga chiqarsin.</p>
+        <p>Umumta'lim fanlar — ingliz tili, matematika, fizika, ona tili va xalqaro imtihonlarga tayyorlash bizning ixtisosligimiz.</p>
+        <div class="about-features">
+          <div class="feat-row"><div class="feat-dot">✓</div><span>Kichik guruhlar — maksimal 12 o'quvchi</span></div>
+          <div class="feat-row"><div class="feat-dot">✓</div><span>Har bir o'quvchiga individual yondashuv</span></div>
+          <div class="feat-row"><div class="feat-dot">✓</div><span>Ota-onalarga oylik hisobot va natijalar</span></div>
+          <div class="feat-row"><div class="feat-dot">✓</div><span>Maktab dasturiga mos o'quv rejasi</span></div>
+          <div class="feat-row"><div class="feat-dot">✓</div><span>Bepul sinov darsi — majburiyatsiz</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── FAQ ── -->
+<div class="problem-wrap" id="faq">
+  <div class="section reveal">
+    <span class="section-label">Savol-Javob</span>
+    <h2>Ko'p so'raladigan <em>savollar</em></h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          Darslar qanday jadval bilan o'tiladi?
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-a">Haftada 3 marta, har bir dars 1.5 soat. Jadval o'quvchining maktab darslariga qarab tuziladi — qulay vaqt tanlanadi.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          Guruhda necha o'quvchi bo'ladi?
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-a">Maksimal 12 o'quvchi. Kichik guruh o'qituvchiga har bir o'quvchiga yetarli e'tibor berish imkonini beradi.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          Boshlang'ich sinf bolalarini qabul qilasizmi?
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-a">Ha! 1–4-sinf o'quvchilari uchun Matematika va Ingliz tili kurslari alohida tuzilgan. Darslar o'yin va faol usullar orqali o'tiladi.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          IELTS kursiga qanday daraja bilan kelish mumkin?
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-a">Intermediate va unda yuqori darajadagilar uchun. Avval bepul sinov darsi o'tkaziladi va darajangiz aniqlanadi, so'ng mos guruhga yo'naltirilasiz.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          Narxlar qancha?
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-a">Fan va darajaga qarab oylik to'lov farq qiladi. Aniq narxni bilish uchun bepul konsultatsiya uchun yozing — batafsil ma'lumot beramiz.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          Sinov darsidan keyin ro'yxatdan o'tish majburiymu?
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-a">Yo'q. Bepul sinov darsi hech qanday majburiyatsiz. Darsdan so'ng o'zingiz qaror qilasiz.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── CTA ── -->
+<section class="cta-section" id="cta">
+  <div class="cta-container">
+    <div class="cta-box reveal">
+      <h2>Kelajak sari birinchi qadamni <em>bugun tashlang!</em></h2>
+      <p class="cta-sub">
+        Bepul konsultatsiya va sinov darsiga yoziling. 
+        Biz sizga to'g'ri yo'lni tanlashda yordam beramiz.
+      </p>
+
+      <div class="cta-actions">
+        <button class="nav-cta main-cta" onclick="openModal()">
+          Bepul sinov darsiga yozilish →
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="foot-logo">Intellect<span>Kokand</span></div>
+  <p>©   2026   IntellectKokand   O'quv Markazi  -  Qo'qon</p>
+  <div class="foot-links">
+    <a href="#">Instagram</a>
+    <a href="#">Telegram</a>
+    <a href="#">YouTube</a>
+    <a href="#">Aloqa</a>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
